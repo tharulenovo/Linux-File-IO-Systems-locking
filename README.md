@@ -72,10 +72,8 @@ int main(int argc, char *argv[]) {
 }
 ```
 ## OUTPUT
-<img width="519" height="51" alt="image" src="https://github.com/user-attachments/assets/48391df3-c61f-4ee1-9378-60cf9c8d0d50" />
 
-<img width="509" height="48" alt="image" src="https://github.com/user-attachments/assets/529155de-16ee-4360-9594-90b89f37afc9" />
-
+<img width="478" height="393" alt="image" src="https://github.com/user-attachments/assets/61ac826e-a0af-46ee-94cd-db396cfa986f" />
 
 ## 2.To Write a C program that illustrates files locking
 ```
@@ -147,8 +145,7 @@ int main(int argc, char *argv[]) {
 
 ## OUTPUT
 
-<img width="880" height="753" alt="image" src="https://github.com/user-attachments/assets/02108e5b-64b5-42b9-a019-5a7413aa477b" />
-
+<img width="1823" height="651" alt="image" src="https://github.com/user-attachments/assets/a88605a3-bbf3-4384-8b8b-30d9b9b67ce4" />
 
 ## RESULT:
 The programs are executed successfully.
